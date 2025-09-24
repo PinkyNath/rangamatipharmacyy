@@ -1,0 +1,78 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; }
+
+/* Navbar Gradient */
+.navbar-custom {
+  background: linear-gradient(135deg, #dd0b6d, #2daad4, #9b2b6c);
+}
+
+/* Hero Section Gradient */
+.hero {
+  background: linear-gradient(135deg, #7aa32e, #ad3377);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* Category Cards */
+.category-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  color: white;
+}
+.category-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.cat1 { background: linear-gradient(135deg, #ff6a00, #ee0979); }
+.cat2 { background: linear-gradient(135deg, #56ab2f, #a8e063); }
+.cat3 { background: linear-gradient(135deg, #614385, #516395); }
+.cat4 { background: linear-gradient(135deg, #f7971e, #ffd200); }
+
+/* About Section */
+.about {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  color: #333;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Footer Gradient */
+footer {
+  background: linear-gradient(135deg, #2c3e50, #3498db);
+  color: white;
+}
+
+/* Product Cards */
+.product-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-radius: 15px;
+  color: #333;
+}
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.btn-buy {
+  background: linear-gradient(135deg, #56ab2f, #a8e063);
+  color: white;
+  font-weight: bold;
+  border: none;
+}
+.btn-buy:hover { opacity: 0.9; }
+
+/* Prescription Upload */
+.upload-section {
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  border-radius: 15px;
+  padding: 60px 20px;
+  max-width: 600px;
+  margin: 60px auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+.btn-upload {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  font-weight: bold;
+  border: none;
+}
+.btn-upload:hover { opacity: 0.9; }
